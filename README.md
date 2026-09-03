@@ -13,7 +13,7 @@
 
 Currently at Columbia doing an MS in Data Science. I'm mainly focusing on ML + Optimization.
 
-Sometimes I write things on my personal website, [lucabarattini.com](https://www.lucabarattini.com/). Though, that one is not always updated either. I'm focused on building, not optimizing my public relations.
+Sometimes I write things on my personal website, [lucabarattini.com](https://www.lucabarattini.com/). Though, that one is not always updated either. I'm building, not optimizing my public relations.
 
 ---
 
