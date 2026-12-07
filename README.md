@@ -17,13 +17,7 @@ Sometimes I write things on my personal website, [lucabarattini.com](https://www
 
 ---
 
-## A couple of projects
-
-- [MCMC Cipher Decryption](https://github.com/lucabarattini/Application-of-MCMC-Algorith-to-Decrypt-Simple-Substitution-Ciphers), breaking simple substitution ciphers with a Metropolis-Hastings MCMC chain.
-- [AI Hedge Fund](https://github.com/fede-giorgi/ai-agent), a multi-agent system deciding whether to buy, sell or hold based on different signals.
-- Secret project. Still confidential.
-
-#### Interesting facts
+**Interesting facts**
 
 At 16yrs I became the most active contributor in the Italian Hackintosh Community. Spent 3 years rewriting kexts (drivers) and boot configs to force macOS onto custom non-Apple hardware. Open-sourced everything here. This project thought me at a young age not only how to write code but also how to persist overtime when things didn't went as planned. 
 
